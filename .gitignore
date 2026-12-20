@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Local AI / IDE / OS files
+.gemini/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Unnecessary data, nested repo, and presentation images
+data/
+foi-research-api/
+image/
+
+# Local notes & command scratch files
+LINE_Bot修改清單.md
+console_commands.txt
